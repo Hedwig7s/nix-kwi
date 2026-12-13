@@ -1,10 +1,10 @@
 {
   "formatVersion": 3,
-  "tag": "kwi-a8a75669784b-isy0i3p046",
+  "tag": "kwi-755d5a37de7a-6zlxvbi2fc",
   "version": "0.2.80-unstable",
-  "upstreamRev": "a8a75669784bb03be46500d4dce68cbee770e531",
+  "upstreamRev": "755d5a37de7aee48c2be45234638e7261d081ce3",
   "archiveName": "kwi-x86_64-linux.tar.gz",
-  "sha256": "sha256-L8xI1J7OYzwN4tir8uTLDvrHVh5sRfZVEkuhareCNbs=",
-  "kwiStorePath": "/nix/store/isy0i3p046f7ywmi27x54ikm57vwfi1j-kwi-0.2.80-unstable",
+  "sha256": "sha256-mj6OEfMrBlZREewGrV6gYB5dSR9XXQ7yIDGCC/zJmME=",
+  "kwiStorePath": "/nix/store/6zlxvbi2fcy2zspg9cgnv1gnsj2b424l-kwi-0.2.80-unstable",
   "libghosttyStorePath": "/nix/store/cf0ks3ws91zvgmdhswyky17cby7s5dwg-libghostty-vt-1.0.2"
 }
